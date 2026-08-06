@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Sun Karania</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f6f2ea;
+    color:#222;
+    font-family:'Inter',sans-serif;
+    overflow-x:hidden;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:40px;
+}
+
+h1{
+    font-family:'Cormorant Garamond',serif;
+    font-size:72px;
+    font-weight:600;
+    letter-spacing:3px;
+}
+
+.subtitle{
+    margin-top:20px;
+    max-width:650px;
+    font-size:18px;
+    line-height:1.8;
+    color:#666;
+}
+
+button{
+    margin-top:50px;
+    padding:15px 40px;
+    border:1px solid #222;
+    background:transparent;
+    cursor:pointer;
+    font-size:15px;
+    transition:.35s;
+}
+
+button:hover{
+    background:#222;
+    color:white;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    font-family:'Cormorant Garamond',serif;
+    font-size:48px;
+    margin-bottom:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card h3{
+    font-family:'Cormorant Garamond',serif;
+    font-size:30px;
+    padding:20px 20px 10px;
+}
+
+.card p{
+    padding:0 20px 25px;
+    color:#666;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#777;
+}
+</style>
+
+</head>
+<body>
+
+<div class="hero">
+    <h1>The Sun Karania</h1>
+
+    <p class="subtitle">
+        A personal collection of photography, art, travel, automobiles,
+        and stories presented as a timeless digital gallery.
+    </p>
+
+    <button onclick="scrollToGallery()">Enter Gallery</button>
+</div>
+
+<section id="gallery">
+
+<h2 class="section-title">Collections</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://picsum.photos/500/500?random=1">
+<h3>Photography</h3>
+<p>Landscapes, portraits, and visual storytelling.</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/500/500?random=2">
+<h3>Automobiles</h3>
+<p>A curated collection celebrating automotive design.</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/500/500?random=3">
+<h3>Travel</h3>
+<p>Places that inspire curiosity and creativity.</p>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/500/500?random=4">
+<h3>Journal</h3>
+<p>Thoughts, essays, and observations.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 The Sun Karania
+</footer>
+
+<script>
+function scrollToGallery(){
+    document.getElementById("gallery").scrollIntoView({
+        behavior:"smooth"
+    });
+}
+</script>
+
+</body>
+</html>
